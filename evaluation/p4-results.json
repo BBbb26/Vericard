@@ -1,0 +1,137 @@
+{
+  "fields": {
+    "correct": 57,
+    "missing": 3,
+    "wrong": 0,
+    "conflicting": 0
+  },
+  "holdout": {
+    "correct": 13,
+    "missing": 1,
+    "wrong": 0,
+    "conflicting": 0
+  },
+  "unresolved": [
+    [
+      "review-25",
+      "listPrice",
+      "missing"
+    ],
+    [
+      "review-32",
+      "listPrice",
+      "missing"
+    ],
+    [
+      "review-29",
+      "listPrice",
+      "missing"
+    ]
+  ],
+  "grouping": {
+    "groups": 34,
+    "covered": 90,
+    "unmatched": 25,
+    "suggestedPairs": 97,
+    "correctPairs": 97,
+    "wrongPairs": 0,
+    "truePairs": 162,
+    "precision": 1,
+    "recall": 0.5987654320987654
+  },
+  "historical": {
+    "calls": 16,
+    "input": 3537,
+    "output": 452,
+    "medianMs": 473,
+    "maxMs": 1137,
+    "peakNoCacheYuan": 0.01069
+  },
+  "cases": [
+    {
+      "q": "我打算去十一回，晚六点，预算四百块",
+      "pass": true,
+      "mode": "update"
+    },
+    {
+      "q": "那我如果去十五次呢？",
+      "pass": true,
+      "mode": "preview"
+    },
+    {
+      "q": "要是少去两次呢",
+      "pass": true,
+      "mode": "preview"
+    },
+    {
+      "q": "到期了可以退款吗？",
+      "pass": true,
+      "mode": "topics"
+    },
+    {
+      "q": "我是说晚上七点，不是六点",
+      "pass": true,
+      "mode": "update"
+    },
+    {
+      "q": "不对，改成十二次",
+      "pass": true,
+      "mode": "update"
+    },
+    {
+      "q": "每星期三次",
+      "pass": true,
+      "mode": "update"
+    },
+    {
+      "q": "一周两回",
+      "pass": true,
+      "mode": "update"
+    },
+    {
+      "q": "每周三次，连续四周，总共十五次",
+      "pass": true,
+      "mode": "clarify"
+    },
+    {
+      "q": "单次三十元，月卡几次回本？",
+      "pass": true,
+      "mode": "valueAnswer"
+    },
+    {
+      "q": "预算不用考虑了",
+      "pass": true,
+      "mode": "update"
+    },
+    {
+      "q": "如果预算只有两百元呢",
+      "pass": true,
+      "mode": "preview"
+    },
+    {
+      "q": "我的计划",
+      "pass": true,
+      "mode": "recap"
+    },
+    {
+      "q": "去十到十五次，晚上七点",
+      "pass": true,
+      "mode": "update"
+    },
+    {
+      "q": "少去两次呢",
+      "pass": true,
+      "mode": "clarify"
+    },
+    {
+      "q": "单次30元",
+      "pass": true,
+      "mode": "update"
+    },
+    {
+      "q": "改成五次",
+      "pass": true,
+      "mode": "update"
+    }
+  ]
+}

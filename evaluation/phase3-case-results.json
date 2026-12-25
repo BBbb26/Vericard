@@ -1,0 +1,4108 @@
+{
+  "cases": [
+    {
+      "name": "A",
+      "goal": {
+        "frequency": 3,
+        "weeks": 3,
+        "visits": 9,
+        "days": 21,
+        "planConflict": false,
+        "visitRange": null,
+        "monthApproximation": false,
+        "start": "2026-11-10",
+        "weekdays": [
+          2,
+          4,
+          6
+        ],
+        "minutes": 120,
+        "arrivals": {
+          "time": "19:00"
+        },
+        "arrivalExamples": null
+      },
+      "result": {
+        "base": {
+          "visits": 9,
+          "states": 3,
+          "truncated": false,
+          "budgetCents": null,
+          "allowMix": false,
+          "best": {
+            "cost": 22900,
+            "covered": 9,
+            "missing": 0,
+            "items": [
+              {
+                "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "name": "10次卡〖20楼南向一线上塘河景〗",
+                "quantity": 1,
+                "cost": 22900,
+                "covered": 9,
+                "unused": 1,
+                "existing": false,
+                "assumedMultiple": false
+              }
+            ],
+            "notes": [
+              "截图还有未核实的使用限制",
+              "购买后 90 天的有效期限需按实际购买日核对",
+              "核销后有效期待确认",
+              "按次或按天核销待确认"
+            ],
+            "unused": 1,
+            "visitPlan": [
+              {
+                "index": 0,
+                "date": "2026-11-10",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 1,
+                "date": "2026-11-12",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 2,
+                "date": "2026-11-14",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 3,
+                "date": "2026-11-17",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 4,
+                "date": "2026-11-19",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 5,
+                "date": "2026-11-21",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 6,
+                "date": "2026-11-24",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 7,
+                "date": "2026-11-26",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 8,
+                "date": "2026-11-28",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              }
+            ]
+          },
+          "alternatives": [
+            {
+              "cost": 35900,
+              "covered": 9,
+              "missing": 0,
+              "items": [
+                {
+                  "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+                  "quantity": 1,
+                  "cost": 35900,
+                  "covered": 9,
+                  "unused": null,
+                  "existing": false,
+                  "assumedMultiple": false
+                }
+              ],
+              "notes": [
+                "截图还有未核实的使用限制",
+                "购买后有效天数有多个候选，需核对原文",
+                "连续使用期起算点尚需核实"
+              ],
+              "unused": 0,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-17",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-19",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-24",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-26",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                }
+              ]
+            },
+            {
+              "cost": 0,
+              "covered": 0,
+              "missing": 9,
+              "items": [],
+              "notes": [],
+              "unused": 0,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-17",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-19",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-24",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-26",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                }
+              ]
+            }
+          ],
+          "cheapestFull": {
+            "cost": 22900,
+            "covered": 9,
+            "missing": 0,
+            "items": [
+              {
+                "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "name": "10次卡〖20楼南向一线上塘河景〗",
+                "quantity": 1,
+                "cost": 22900,
+                "covered": 9,
+                "unused": 1,
+                "existing": false,
+                "assumedMultiple": false
+              }
+            ],
+            "notes": [
+              "截图还有未核实的使用限制",
+              "购买后 90 天的有效期限需按实际购买日核对",
+              "核销后有效期待确认",
+              "按次或按天核销待确认"
+            ],
+            "unused": 1,
+            "visitPlan": [
+              {
+                "index": 0,
+                "date": "2026-11-10",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 1,
+                "date": "2026-11-12",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 2,
+                "date": "2026-11-14",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 3,
+                "date": "2026-11-17",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 4,
+                "date": "2026-11-19",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 5,
+                "date": "2026-11-21",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 6,
+                "date": "2026-11-24",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 7,
+                "date": "2026-11-26",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 8,
+                "date": "2026-11-28",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              }
+            ]
+          },
+          "feasible": true,
+          "strategy": "单方案与已有权益匹配"
+        },
+        "scenarios": [],
+        "assumptions": [],
+        "unavailable": [],
+        "walletChoices": [],
+        "profile": {
+          "mode": "study",
+          "start": 20767,
+          "startMinute": 1140,
+          "weeks": 3,
+          "selected": [
+            2,
+            4,
+            6
+          ],
+          "frequency": 3,
+          "minutes": 120,
+          "visitOffsets": [
+            0,
+            2,
+            4,
+            7,
+            9,
+            11,
+            14,
+            16,
+            18
+          ],
+          "arrivalByDay": [
+            null,
+            null
+          ],
+          "sameProduct": true
+        },
+        "offers": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "price": 22900,
+            "type": "visits"
+          },
+          {
+            "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+            "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+            "price": 35900,
+            "type": "period"
+          }
+        ],
+        "conditional": true
+      },
+      "questions": [],
+      "steps": [
+        {
+          "tool": "read_packages",
+          "detail": "读取 2 个有明确报价与类型的购买选项；0 个暂未进入计算。"
+        },
+        {
+          "tool": "optimize",
+          "detail": "对 9 次到访搜索了 3 个购买组合，并为每次到访匹配可用权益。"
+        },
+        {
+          "tool": "verify",
+          "detail": "已核对匹配去重、使用日期时段、数量限制、预算及总支出。"
+        },
+        {
+          "tool": "finish",
+          "detail": "已获得当前条件下可执行候选。"
+        }
+      ]
+    },
+    {
+      "name": "B",
+      "goal": {
+        "frequency": 4,
+        "weeks": 4,
+        "visits": 16,
+        "days": 28,
+        "planConflict": false,
+        "visitRange": null,
+        "monthApproximation": false,
+        "start": "2026-11-10",
+        "weekdays": [
+          2,
+          4,
+          6,
+          0
+        ],
+        "minutes": 120,
+        "arrivals": {
+          "time": "19:00"
+        },
+        "arrivalExamples": null,
+        "purchaseCaps": {
+          "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4": 2
+        }
+      },
+      "result": {
+        "base": {
+          "visits": 16,
+          "states": 4,
+          "truncated": false,
+          "budgetCents": null,
+          "allowMix": false,
+          "best": {
+            "cost": 35900,
+            "covered": 16,
+            "missing": 0,
+            "items": [
+              {
+                "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+                "quantity": 1,
+                "cost": 35900,
+                "covered": 16,
+                "unused": null,
+                "existing": false,
+                "assumedMultiple": false
+              }
+            ],
+            "notes": [
+              "截图还有未核实的使用限制",
+              "购买后有效天数有多个候选，需核对原文",
+              "连续使用期起算点尚需核实"
+            ],
+            "unused": 0,
+            "visitPlan": [
+              {
+                "index": 0,
+                "date": "2026-11-10",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 1,
+                "date": "2026-11-12",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 2,
+                "date": "2026-11-14",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 3,
+                "date": "2026-11-15",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 4,
+                "date": "2026-11-17",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 5,
+                "date": "2026-11-19",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 6,
+                "date": "2026-11-21",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 7,
+                "date": "2026-11-22",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 8,
+                "date": "2026-11-24",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 9,
+                "date": "2026-11-26",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 10,
+                "date": "2026-11-28",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 11,
+                "date": "2026-11-29",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 12,
+                "date": "2026-12-01",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 13,
+                "date": "2026-12-03",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 14,
+                "date": "2026-12-05",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 15,
+                "date": "2026-12-06",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              }
+            ]
+          },
+          "alternatives": [
+            {
+              "cost": 45800,
+              "covered": 16,
+              "missing": 0,
+              "items": [
+                {
+                  "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "name": "10次卡〖20楼南向一线上塘河景〗",
+                  "quantity": 2,
+                  "cost": 45800,
+                  "covered": 16,
+                  "unused": 4,
+                  "existing": false,
+                  "assumedMultiple": true
+                }
+              ],
+              "notes": [
+                "截图还有未核实的使用限制",
+                "购买数量按对话提供的条件试算，使用限制仍需核对",
+                "购买后 90 天的有效期限需按实际购买日核对",
+                "核销后有效期待确认",
+                "按次或按天核销待确认",
+                "同款多份能否合用仍需核对，本组合按可合用条件试算"
+              ],
+              "unused": 4,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-15",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-17",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-19",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-22",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-24",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 9,
+                  "date": "2026-11-26",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 10,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 11,
+                  "date": "2026-11-29",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 12,
+                  "date": "2026-12-01",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 13,
+                  "date": "2026-12-03",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 14,
+                  "date": "2026-12-05",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 15,
+                  "date": "2026-12-06",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                }
+              ]
+            },
+            {
+              "cost": 22900,
+              "covered": 10,
+              "missing": 6,
+              "items": [
+                {
+                  "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "name": "10次卡〖20楼南向一线上塘河景〗",
+                  "quantity": 1,
+                  "cost": 22900,
+                  "covered": 10,
+                  "unused": 0,
+                  "existing": false,
+                  "assumedMultiple": false
+                }
+              ],
+              "notes": [
+                "截图还有未核实的使用限制",
+                "购买后 90 天的有效期限需按实际购买日核对",
+                "核销后有效期待确认",
+                "按次或按天核销待确认"
+              ],
+              "unused": 0,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-15",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-17",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-19",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-22",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-24",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 9,
+                  "date": "2026-11-26",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 10,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 11,
+                  "date": "2026-11-29",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 12,
+                  "date": "2026-12-01",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 13,
+                  "date": "2026-12-03",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 14,
+                  "date": "2026-12-05",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 15,
+                  "date": "2026-12-06",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                }
+              ]
+            },
+            {
+              "cost": 0,
+              "covered": 0,
+              "missing": 16,
+              "items": [],
+              "notes": [],
+              "unused": 0,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-15",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-17",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-19",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-22",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-24",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 9,
+                  "date": "2026-11-26",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 10,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 11,
+                  "date": "2026-11-29",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 12,
+                  "date": "2026-12-01",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 13,
+                  "date": "2026-12-03",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 14,
+                  "date": "2026-12-05",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 15,
+                  "date": "2026-12-06",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                }
+              ]
+            }
+          ],
+          "cheapestFull": {
+            "cost": 35900,
+            "covered": 16,
+            "missing": 0,
+            "items": [
+              {
+                "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+                "quantity": 1,
+                "cost": 35900,
+                "covered": 16,
+                "unused": null,
+                "existing": false,
+                "assumedMultiple": false
+              }
+            ],
+            "notes": [
+              "截图还有未核实的使用限制",
+              "购买后有效天数有多个候选，需核对原文",
+              "连续使用期起算点尚需核实"
+            ],
+            "unused": 0,
+            "visitPlan": [
+              {
+                "index": 0,
+                "date": "2026-11-10",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 1,
+                "date": "2026-11-12",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 2,
+                "date": "2026-11-14",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 3,
+                "date": "2026-11-15",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 4,
+                "date": "2026-11-17",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 5,
+                "date": "2026-11-19",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 6,
+                "date": "2026-11-21",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 7,
+                "date": "2026-11-22",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 8,
+                "date": "2026-11-24",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 9,
+                "date": "2026-11-26",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 10,
+                "date": "2026-11-28",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 11,
+                "date": "2026-11-29",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 12,
+                "date": "2026-12-01",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 13,
+                "date": "2026-12-03",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 14,
+                "date": "2026-12-05",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              },
+              {
+                "index": 15,
+                "date": "2026-12-06",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+              }
+            ]
+          },
+          "feasible": true,
+          "strategy": "单方案与已有权益匹配"
+        },
+        "scenarios": [],
+        "assumptions": [],
+        "unavailable": [],
+        "walletChoices": [],
+        "profile": {
+          "mode": "study",
+          "start": 20767,
+          "startMinute": 1140,
+          "weeks": 4,
+          "selected": [
+            2,
+            4,
+            6,
+            0
+          ],
+          "frequency": 4,
+          "minutes": 120,
+          "visitOffsets": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            14,
+            16,
+            18,
+            19,
+            21,
+            23,
+            25,
+            26
+          ],
+          "arrivalByDay": [
+            null,
+            null
+          ],
+          "sameProduct": true
+        },
+        "offers": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "price": 22900,
+            "type": "visits"
+          },
+          {
+            "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+            "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+            "price": 35900,
+            "type": "period"
+          }
+        ],
+        "conditional": true
+      },
+      "questions": [],
+      "steps": [
+        {
+          "tool": "read_packages",
+          "detail": "读取 2 个有明确报价与类型的购买选项；0 个暂未进入计算。"
+        },
+        {
+          "tool": "optimize",
+          "detail": "对 16 次到访搜索了 4 个购买组合，并为每次到访匹配可用权益。"
+        },
+        {
+          "tool": "verify",
+          "detail": "已核对匹配去重、使用日期时段、数量限制、预算及总支出。"
+        },
+        {
+          "tool": "finish",
+          "detail": "已获得当前条件下可执行候选。"
+        }
+      ]
+    },
+    {
+      "name": "C",
+      "goal": {
+        "frequency": 4,
+        "weeks": 4,
+        "visits": 16,
+        "days": 28,
+        "planConflict": false,
+        "visitRange": null,
+        "monthApproximation": false,
+        "start": "2026-11-10",
+        "weekdays": [
+          2,
+          4,
+          6,
+          0
+        ],
+        "minutes": 120,
+        "arrivals": {
+          "workdays": "14:00",
+          "weekends": "19:00"
+        },
+        "arrivalExamples": null,
+        "purchaseCaps": {
+          "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4": 2
+        }
+      },
+      "result": {
+        "base": {
+          "visits": 16,
+          "states": 4,
+          "truncated": false,
+          "budgetCents": null,
+          "allowMix": false,
+          "best": {
+            "cost": 45800,
+            "covered": 16,
+            "missing": 0,
+            "items": [
+              {
+                "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "name": "10次卡〖20楼南向一线上塘河景〗",
+                "quantity": 2,
+                "cost": 45800,
+                "covered": 16,
+                "unused": 4,
+                "existing": false,
+                "assumedMultiple": true
+              }
+            ],
+            "notes": [
+              "截图还有未核实的使用限制",
+              "购买数量按对话提供的条件试算，使用限制仍需核对",
+              "购买后 90 天的有效期限需按实际购买日核对",
+              "核销后有效期待确认",
+              "按次或按天核销待确认",
+              "同款多份能否合用仍需核对，本组合按可合用条件试算"
+            ],
+            "unused": 4,
+            "visitPlan": [
+              {
+                "index": 0,
+                "date": "2026-11-10",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 1,
+                "date": "2026-11-12",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 2,
+                "date": "2026-11-14",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 3,
+                "date": "2026-11-15",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 4,
+                "date": "2026-11-17",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 5,
+                "date": "2026-11-19",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 6,
+                "date": "2026-11-21",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 7,
+                "date": "2026-11-22",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 8,
+                "date": "2026-11-24",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 9,
+                "date": "2026-11-26",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 10,
+                "date": "2026-11-28",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 11,
+                "date": "2026-11-29",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 12,
+                "date": "2026-12-01",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 13,
+                "date": "2026-12-03",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 14,
+                "date": "2026-12-05",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 15,
+                "date": "2026-12-06",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              }
+            ]
+          },
+          "alternatives": [
+            {
+              "cost": 22900,
+              "covered": 10,
+              "missing": 6,
+              "items": [
+                {
+                  "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "name": "10次卡〖20楼南向一线上塘河景〗",
+                  "quantity": 1,
+                  "cost": 22900,
+                  "covered": 10,
+                  "unused": 0,
+                  "existing": false,
+                  "assumedMultiple": false
+                }
+              ],
+              "notes": [
+                "截图还有未核实的使用限制",
+                "购买后 90 天的有效期限需按实际购买日核对",
+                "核销后有效期待确认",
+                "按次或按天核销待确认"
+              ],
+              "unused": 0,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-15",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-17",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-19",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-22",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-24",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 9,
+                  "date": "2026-11-26",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 10,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 11,
+                  "date": "2026-11-29",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 12,
+                  "date": "2026-12-01",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 13,
+                  "date": "2026-12-03",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                  "optionName": "10次卡〖20楼南向一线上塘河景〗"
+                },
+                {
+                  "index": 14,
+                  "date": "2026-12-05",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 15,
+                  "date": "2026-12-06",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                }
+              ]
+            },
+            {
+              "cost": 35900,
+              "covered": 8,
+              "missing": 8,
+              "items": [
+                {
+                  "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+                  "quantity": 1,
+                  "cost": 35900,
+                  "covered": 8,
+                  "unused": null,
+                  "existing": false,
+                  "assumedMultiple": false
+                }
+              ],
+              "notes": [
+                "截图还有未核实的使用限制",
+                "购买后有效天数有多个候选，需核对原文",
+                "连续使用期起算点尚需核实"
+              ],
+              "unused": 0,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-15",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-17",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-19",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-22",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-24",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 9,
+                  "date": "2026-11-26",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 10,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 11,
+                  "date": "2026-11-29",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 12,
+                  "date": "2026-12-01",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 13,
+                  "date": "2026-12-03",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 14,
+                  "date": "2026-12-05",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 15,
+                  "date": "2026-12-06",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                }
+              ]
+            },
+            {
+              "cost": 0,
+              "covered": 0,
+              "missing": 16,
+              "items": [],
+              "notes": [],
+              "unused": 0,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-15",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-17",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-19",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-22",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-24",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 9,
+                  "date": "2026-11-26",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 10,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 11,
+                  "date": "2026-11-29",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 12,
+                  "date": "2026-12-01",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 13,
+                  "date": "2026-12-03",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 14,
+                  "date": "2026-12-05",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 15,
+                  "date": "2026-12-06",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                }
+              ]
+            }
+          ],
+          "cheapestFull": {
+            "cost": 45800,
+            "covered": 16,
+            "missing": 0,
+            "items": [
+              {
+                "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "name": "10次卡〖20楼南向一线上塘河景〗",
+                "quantity": 2,
+                "cost": 45800,
+                "covered": 16,
+                "unused": 4,
+                "existing": false,
+                "assumedMultiple": true
+              }
+            ],
+            "notes": [
+              "截图还有未核实的使用限制",
+              "购买数量按对话提供的条件试算，使用限制仍需核对",
+              "购买后 90 天的有效期限需按实际购买日核对",
+              "核销后有效期待确认",
+              "按次或按天核销待确认",
+              "同款多份能否合用仍需核对，本组合按可合用条件试算"
+            ],
+            "unused": 4,
+            "visitPlan": [
+              {
+                "index": 0,
+                "date": "2026-11-10",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 1,
+                "date": "2026-11-12",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 2,
+                "date": "2026-11-14",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 3,
+                "date": "2026-11-15",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 4,
+                "date": "2026-11-17",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 5,
+                "date": "2026-11-19",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 6,
+                "date": "2026-11-21",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 7,
+                "date": "2026-11-22",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 8,
+                "date": "2026-11-24",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 9,
+                "date": "2026-11-26",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 10,
+                "date": "2026-11-28",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 11,
+                "date": "2026-11-29",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 12,
+                "date": "2026-12-01",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 13,
+                "date": "2026-12-03",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 14,
+                "date": "2026-12-05",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 15,
+                "date": "2026-12-06",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              }
+            ]
+          },
+          "feasible": true,
+          "strategy": "单方案与已有权益匹配"
+        },
+        "scenarios": [],
+        "assumptions": [],
+        "unavailable": [],
+        "walletChoices": [],
+        "profile": {
+          "mode": "study",
+          "start": 20767,
+          "startMinute": null,
+          "weeks": 4,
+          "selected": [
+            2,
+            4,
+            6,
+            0
+          ],
+          "frequency": 4,
+          "minutes": 120,
+          "visitOffsets": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            14,
+            16,
+            18,
+            19,
+            21,
+            23,
+            25,
+            26
+          ],
+          "arrivalByDay": [
+            840,
+            1140
+          ],
+          "sameProduct": true
+        },
+        "offers": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "price": 22900,
+            "type": "visits"
+          },
+          {
+            "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+            "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+            "price": 35900,
+            "type": "period"
+          }
+        ],
+        "conditional": true
+      },
+      "questions": [],
+      "steps": [
+        {
+          "tool": "read_packages",
+          "detail": "读取 2 个有明确报价与类型的购买选项；0 个暂未进入计算。"
+        },
+        {
+          "tool": "optimize",
+          "detail": "对 16 次到访搜索了 4 个购买组合，并为每次到访匹配可用权益。"
+        },
+        {
+          "tool": "verify",
+          "detail": "已核对匹配去重、使用日期时段、数量限制、预算及总支出。"
+        },
+        {
+          "tool": "finish",
+          "detail": "已获得当前条件下可执行候选。"
+        }
+      ]
+    },
+    {
+      "name": "D",
+      "goal": {
+        "frequency": 4,
+        "weeks": 4,
+        "visits": 16,
+        "days": 28,
+        "planConflict": false,
+        "visitRange": null,
+        "monthApproximation": false,
+        "start": "2026-11-10",
+        "weekdays": [
+          2,
+          4,
+          6,
+          0
+        ],
+        "minutes": 120,
+        "arrivals": {
+          "workdays": "14:00",
+          "weekends": "19:00"
+        },
+        "arrivalExamples": null,
+        "purchaseCaps": {
+          "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4": 2
+        },
+        "budgetCents": 40000,
+        "allowMix": false
+      },
+      "result": {
+        "base": {
+          "visits": 16,
+          "states": 3,
+          "truncated": false,
+          "budgetCents": 40000,
+          "allowMix": false,
+          "best": {
+            "cost": 22900,
+            "covered": 10,
+            "missing": 6,
+            "items": [
+              {
+                "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "name": "10次卡〖20楼南向一线上塘河景〗",
+                "quantity": 1,
+                "cost": 22900,
+                "covered": 10,
+                "unused": 0,
+                "existing": false,
+                "assumedMultiple": false
+              }
+            ],
+            "notes": [
+              "截图还有未核实的使用限制",
+              "购买后 90 天的有效期限需按实际购买日核对",
+              "核销后有效期待确认",
+              "按次或按天核销待确认",
+              "按本次关联商家的明确回复试算，保留原始条款"
+            ],
+            "unused": 0,
+            "visitPlan": [
+              {
+                "index": 0,
+                "date": "2026-11-10",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 1,
+                "date": "2026-11-12",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 2,
+                "date": "2026-11-14",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 3,
+                "date": "2026-11-15",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 4,
+                "date": "2026-11-17",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 5,
+                "date": "2026-11-19",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 6,
+                "date": "2026-11-21",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": null,
+                "optionName": null
+              },
+              {
+                "index": 7,
+                "date": "2026-11-22",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": null,
+                "optionName": null
+              },
+              {
+                "index": 8,
+                "date": "2026-11-24",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 9,
+                "date": "2026-11-26",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 10,
+                "date": "2026-11-28",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": null,
+                "optionName": null
+              },
+              {
+                "index": 11,
+                "date": "2026-11-29",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": null,
+                "optionName": null
+              },
+              {
+                "index": 12,
+                "date": "2026-12-01",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 13,
+                "date": "2026-12-03",
+                "time": "14:00",
+                "minutes": 120,
+                "optionId": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+                "optionName": "10次卡〖20楼南向一线上塘河景〗"
+              },
+              {
+                "index": 14,
+                "date": "2026-12-05",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": null,
+                "optionName": null
+              },
+              {
+                "index": 15,
+                "date": "2026-12-06",
+                "time": "19:00",
+                "minutes": 120,
+                "optionId": null,
+                "optionName": null
+              }
+            ]
+          },
+          "alternatives": [
+            {
+              "cost": 35900,
+              "covered": 8,
+              "missing": 8,
+              "items": [
+                {
+                  "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+                  "quantity": 1,
+                  "cost": 35900,
+                  "covered": 8,
+                  "unused": null,
+                  "existing": false,
+                  "assumedMultiple": false
+                }
+              ],
+              "notes": [
+                "截图还有未核实的使用限制",
+                "购买后有效天数有多个候选，需核对原文",
+                "连续使用期起算点尚需核实"
+              ],
+              "unused": 0,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-15",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-17",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-19",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-22",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-24",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 9,
+                  "date": "2026-11-26",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 10,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 11,
+                  "date": "2026-11-29",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 12,
+                  "date": "2026-12-01",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 13,
+                  "date": "2026-12-03",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 14,
+                  "date": "2026-12-05",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                },
+                {
+                  "index": 15,
+                  "date": "2026-12-06",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+                  "optionName": "晚自习月卡〖3.1米层高宽敞舒适〗"
+                }
+              ]
+            },
+            {
+              "cost": 0,
+              "covered": 0,
+              "missing": 16,
+              "items": [],
+              "notes": [],
+              "unused": 0,
+              "visitPlan": [
+                {
+                  "index": 0,
+                  "date": "2026-11-10",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 1,
+                  "date": "2026-11-12",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 2,
+                  "date": "2026-11-14",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 3,
+                  "date": "2026-11-15",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 4,
+                  "date": "2026-11-17",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 5,
+                  "date": "2026-11-19",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 6,
+                  "date": "2026-11-21",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 7,
+                  "date": "2026-11-22",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 8,
+                  "date": "2026-11-24",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 9,
+                  "date": "2026-11-26",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 10,
+                  "date": "2026-11-28",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 11,
+                  "date": "2026-11-29",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 12,
+                  "date": "2026-12-01",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 13,
+                  "date": "2026-12-03",
+                  "time": "14:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 14,
+                  "date": "2026-12-05",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                },
+                {
+                  "index": 15,
+                  "date": "2026-12-06",
+                  "time": "19:00",
+                  "minutes": 120,
+                  "optionId": null,
+                  "optionName": null
+                }
+              ]
+            }
+          ],
+          "cheapestFull": null,
+          "feasible": false,
+          "strategy": "单方案与已有权益匹配"
+        },
+        "scenarios": [],
+        "assumptions": [],
+        "unavailable": [],
+        "walletChoices": [],
+        "profile": {
+          "mode": "study",
+          "start": 20767,
+          "startMinute": null,
+          "weeks": 4,
+          "selected": [
+            2,
+            4,
+            6,
+            0
+          ],
+          "frequency": 4,
+          "minutes": 120,
+          "visitOffsets": [
+            0,
+            2,
+            4,
+            5,
+            7,
+            9,
+            11,
+            12,
+            14,
+            16,
+            18,
+            19,
+            21,
+            23,
+            25,
+            26
+          ],
+          "arrivalByDay": [
+            840,
+            1140
+          ],
+          "sameProduct": true
+        },
+        "offers": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "price": 22900,
+            "type": "visits"
+          },
+          {
+            "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+            "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+            "price": 35900,
+            "type": "period"
+          }
+        ],
+        "conditional": true
+      },
+      "questions": [
+        {
+          "key": "single",
+          "text": "如果门店支持单次消费，请补充单次价格，我可以计算补差方案。"
+        }
+      ],
+      "steps": [
+        {
+          "tool": "update_constraints",
+          "detail": "关联 10次卡〖20楼南向一线上塘河景〗 的商家回复，更新 1 项约束后重算。"
+        },
+        {
+          "tool": "read_packages",
+          "detail": "读取 2 个有明确报价与类型的购买选项；0 个暂未进入计算。"
+        },
+        {
+          "tool": "optimize",
+          "detail": "对 16 次到访搜索了 3 个购买组合，并为每次到访匹配可用权益。"
+        },
+        {
+          "tool": "verify",
+          "detail": "已核对匹配去重、使用日期时段、数量限制、预算及总支出。"
+        },
+        {
+          "tool": "ask_user",
+          "detail": "如果门店支持单次消费，请补充单次价格，我可以计算补差方案。"
+        }
+      ]
+    }
+  ],
+  "notes": "A-D使用实际商品截图中的报价及时段。两张卡的合用、起算及预约等仍为明确条件试算；E、已有权益及临期风险为标注的模拟样例。",
+  "mixed": {
+    "visits": 12,
+    "states": 34,
+    "truncated": false,
+    "budgetCents": 40000,
+    "allowMix": true,
+    "best": {
+      "cost": 28900,
+      "covered": 12,
+      "missing": 0,
+      "items": [
+        {
+          "id": "pack",
+          "name": "十次卡",
+          "quantity": 1,
+          "cost": 22900,
+          "covered": 10,
+          "unused": 0,
+          "existing": false,
+          "assumedMultiple": false
+        },
+        {
+          "id": "single",
+          "name": "单次消费",
+          "quantity": 2,
+          "cost": 6000,
+          "covered": 2,
+          "unused": 0,
+          "existing": false,
+          "assumedMultiple": false
+        }
+      ],
+      "notes": [
+        "单次可用时长上限待确认",
+        "按次或按天核销待确认"
+      ],
+      "unused": 0,
+      "visitPlan": [
+        {
+          "index": 0,
+          "date": "2026-11-10",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "single",
+          "optionName": "单次消费"
+        },
+        {
+          "index": 1,
+          "date": "2026-11-12",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 2,
+          "date": "2026-11-14",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 3,
+          "date": "2026-11-17",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 4,
+          "date": "2026-11-19",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 5,
+          "date": "2026-11-21",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 6,
+          "date": "2026-11-24",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 7,
+          "date": "2026-11-26",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 8,
+          "date": "2026-11-28",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 9,
+          "date": "2026-12-01",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 10,
+          "date": "2026-12-03",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "single",
+          "optionName": "单次消费"
+        },
+        {
+          "index": 11,
+          "date": "2026-12-05",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        }
+      ]
+    },
+    "alternatives": [
+      {
+        "cost": 31900,
+        "covered": 12,
+        "missing": 0,
+        "items": [
+          {
+            "id": "pack",
+            "name": "十次卡",
+            "quantity": 1,
+            "cost": 22900,
+            "covered": 10,
+            "unused": 0,
+            "existing": false,
+            "assumedMultiple": false
+          },
+          {
+            "id": "single",
+            "name": "单次消费",
+            "quantity": 3,
+            "cost": 9000,
+            "covered": 2,
+            "unused": 1,
+            "existing": false,
+            "assumedMultiple": false
+          }
+        ],
+        "notes": [
+          "单次可用时长上限待确认",
+          "按次或按天核销待确认"
+        ],
+        "unused": 1,
+        "visitPlan": [
+          {
+            "index": 0,
+            "date": "2026-11-10",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 1,
+            "date": "2026-11-12",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 2,
+            "date": "2026-11-14",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 3,
+            "date": "2026-11-17",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 4,
+            "date": "2026-11-19",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 5,
+            "date": "2026-11-21",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 6,
+            "date": "2026-11-24",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 7,
+            "date": "2026-11-26",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 8,
+            "date": "2026-11-28",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 9,
+            "date": "2026-12-01",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 10,
+            "date": "2026-12-03",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 11,
+            "date": "2026-12-05",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          }
+        ]
+      },
+      {
+        "cost": 34900,
+        "covered": 12,
+        "missing": 0,
+        "items": [
+          {
+            "id": "pack",
+            "name": "十次卡",
+            "quantity": 1,
+            "cost": 22900,
+            "covered": 10,
+            "unused": 0,
+            "existing": false,
+            "assumedMultiple": false
+          },
+          {
+            "id": "single",
+            "name": "单次消费",
+            "quantity": 4,
+            "cost": 12000,
+            "covered": 2,
+            "unused": 2,
+            "existing": false,
+            "assumedMultiple": false
+          }
+        ],
+        "notes": [
+          "单次可用时长上限待确认",
+          "按次或按天核销待确认"
+        ],
+        "unused": 2,
+        "visitPlan": [
+          {
+            "index": 0,
+            "date": "2026-11-10",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 1,
+            "date": "2026-11-12",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 2,
+            "date": "2026-11-14",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 3,
+            "date": "2026-11-17",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 4,
+            "date": "2026-11-19",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 5,
+            "date": "2026-11-21",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 6,
+            "date": "2026-11-24",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 7,
+            "date": "2026-11-26",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 8,
+            "date": "2026-11-28",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 9,
+            "date": "2026-12-01",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          },
+          {
+            "index": 10,
+            "date": "2026-12-03",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 11,
+            "date": "2026-12-05",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "pack",
+            "optionName": "十次卡"
+          }
+        ]
+      },
+      {
+        "cost": 35900,
+        "covered": 12,
+        "missing": 0,
+        "items": [
+          {
+            "id": "month",
+            "name": "月卡",
+            "quantity": 1,
+            "cost": 35900,
+            "covered": 12,
+            "unused": null,
+            "existing": false,
+            "assumedMultiple": false
+          }
+        ],
+        "notes": [
+          "单次可用时长上限待确认"
+        ],
+        "unused": 0,
+        "visitPlan": [
+          {
+            "index": 0,
+            "date": "2026-11-10",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 1,
+            "date": "2026-11-12",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 2,
+            "date": "2026-11-14",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 3,
+            "date": "2026-11-17",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 4,
+            "date": "2026-11-19",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 5,
+            "date": "2026-11-21",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 6,
+            "date": "2026-11-24",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 7,
+            "date": "2026-11-26",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 8,
+            "date": "2026-11-28",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 9,
+            "date": "2026-12-01",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 10,
+            "date": "2026-12-03",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          },
+          {
+            "index": 11,
+            "date": "2026-12-05",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "month",
+            "optionName": "月卡"
+          }
+        ]
+      },
+      {
+        "cost": 36000,
+        "covered": 12,
+        "missing": 0,
+        "items": [
+          {
+            "id": "single",
+            "name": "单次消费",
+            "quantity": 12,
+            "cost": 36000,
+            "covered": 12,
+            "unused": 0,
+            "existing": false,
+            "assumedMultiple": false
+          }
+        ],
+        "notes": [],
+        "unused": 0,
+        "visitPlan": [
+          {
+            "index": 0,
+            "date": "2026-11-10",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 1,
+            "date": "2026-11-12",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 2,
+            "date": "2026-11-14",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 3,
+            "date": "2026-11-17",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 4,
+            "date": "2026-11-19",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 5,
+            "date": "2026-11-21",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 6,
+            "date": "2026-11-24",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 7,
+            "date": "2026-11-26",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 8,
+            "date": "2026-11-28",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 9,
+            "date": "2026-12-01",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 10,
+            "date": "2026-12-03",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          },
+          {
+            "index": 11,
+            "date": "2026-12-05",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "single",
+            "optionName": "单次消费"
+          }
+        ]
+      }
+    ],
+    "cheapestFull": {
+      "cost": 28900,
+      "covered": 12,
+      "missing": 0,
+      "items": [
+        {
+          "id": "pack",
+          "name": "十次卡",
+          "quantity": 1,
+          "cost": 22900,
+          "covered": 10,
+          "unused": 0,
+          "existing": false,
+          "assumedMultiple": false
+        },
+        {
+          "id": "single",
+          "name": "单次消费",
+          "quantity": 2,
+          "cost": 6000,
+          "covered": 2,
+          "unused": 0,
+          "existing": false,
+          "assumedMultiple": false
+        }
+      ],
+      "notes": [
+        "单次可用时长上限待确认",
+        "按次或按天核销待确认"
+      ],
+      "unused": 0,
+      "visitPlan": [
+        {
+          "index": 0,
+          "date": "2026-11-10",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "single",
+          "optionName": "单次消费"
+        },
+        {
+          "index": 1,
+          "date": "2026-11-12",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 2,
+          "date": "2026-11-14",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 3,
+          "date": "2026-11-17",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 4,
+          "date": "2026-11-19",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 5,
+          "date": "2026-11-21",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 6,
+          "date": "2026-11-24",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 7,
+          "date": "2026-11-26",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 8,
+          "date": "2026-11-28",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 9,
+          "date": "2026-12-01",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 10,
+          "date": "2026-12-03",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "single",
+          "optionName": "单次消费"
+        },
+        {
+          "index": 11,
+          "date": "2026-12-05",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        }
+      ]
+    },
+    "feasible": true,
+    "strategy": "组合枚举与到访匹配"
+  },
+  "existing": {
+    "visits": 12,
+    "states": 2,
+    "truncated": false,
+    "budgetCents": null,
+    "allowMix": false,
+    "best": {
+      "cost": 22900,
+      "covered": 12,
+      "missing": 0,
+      "items": [
+        {
+          "id": "pack",
+          "name": "十次卡",
+          "quantity": 1,
+          "cost": 22900,
+          "covered": 9,
+          "unused": 1,
+          "existing": false,
+          "assumedMultiple": false
+        },
+        {
+          "id": "old",
+          "name": "已有3次权益",
+          "quantity": 1,
+          "cost": 0,
+          "covered": 3,
+          "unused": 0,
+          "existing": true,
+          "assumedMultiple": false
+        }
+      ],
+      "notes": [
+        "单次可用时长上限待确认",
+        "按次或按天核销待确认"
+      ],
+      "unused": 1,
+      "visitPlan": [
+        {
+          "index": 0,
+          "date": "2026-11-10",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 1,
+          "date": "2026-11-12",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "old",
+          "optionName": "已有3次权益"
+        },
+        {
+          "index": 2,
+          "date": "2026-11-14",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "old",
+          "optionName": "已有3次权益"
+        },
+        {
+          "index": 3,
+          "date": "2026-11-17",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 4,
+          "date": "2026-11-19",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 5,
+          "date": "2026-11-21",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 6,
+          "date": "2026-11-24",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 7,
+          "date": "2026-11-26",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 8,
+          "date": "2026-11-28",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 9,
+          "date": "2026-12-01",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 10,
+          "date": "2026-12-03",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 11,
+          "date": "2026-12-05",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "old",
+          "optionName": "已有3次权益"
+        }
+      ]
+    },
+    "alternatives": [
+      {
+        "cost": 0,
+        "covered": 3,
+        "missing": 9,
+        "items": [
+          {
+            "id": "old",
+            "name": "已有3次权益",
+            "quantity": 1,
+            "cost": 0,
+            "covered": 3,
+            "unused": 0,
+            "existing": true,
+            "assumedMultiple": false
+          }
+        ],
+        "notes": [
+          "单次可用时长上限待确认",
+          "按次或按天核销待确认"
+        ],
+        "unused": 0,
+        "visitPlan": [
+          {
+            "index": 0,
+            "date": "2026-11-10",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "old",
+            "optionName": "已有3次权益"
+          },
+          {
+            "index": 1,
+            "date": "2026-11-12",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "old",
+            "optionName": "已有3次权益"
+          },
+          {
+            "index": 2,
+            "date": "2026-11-14",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": "old",
+            "optionName": "已有3次权益"
+          },
+          {
+            "index": 3,
+            "date": "2026-11-17",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": null,
+            "optionName": null
+          },
+          {
+            "index": 4,
+            "date": "2026-11-19",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": null,
+            "optionName": null
+          },
+          {
+            "index": 5,
+            "date": "2026-11-21",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": null,
+            "optionName": null
+          },
+          {
+            "index": 6,
+            "date": "2026-11-24",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": null,
+            "optionName": null
+          },
+          {
+            "index": 7,
+            "date": "2026-11-26",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": null,
+            "optionName": null
+          },
+          {
+            "index": 8,
+            "date": "2026-11-28",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": null,
+            "optionName": null
+          },
+          {
+            "index": 9,
+            "date": "2026-12-01",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": null,
+            "optionName": null
+          },
+          {
+            "index": 10,
+            "date": "2026-12-03",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": null,
+            "optionName": null
+          },
+          {
+            "index": 11,
+            "date": "2026-12-05",
+            "time": "19:00",
+            "minutes": 120,
+            "optionId": null,
+            "optionName": null
+          }
+        ]
+      }
+    ],
+    "cheapestFull": {
+      "cost": 22900,
+      "covered": 12,
+      "missing": 0,
+      "items": [
+        {
+          "id": "pack",
+          "name": "十次卡",
+          "quantity": 1,
+          "cost": 22900,
+          "covered": 9,
+          "unused": 1,
+          "existing": false,
+          "assumedMultiple": false
+        },
+        {
+          "id": "old",
+          "name": "已有3次权益",
+          "quantity": 1,
+          "cost": 0,
+          "covered": 3,
+          "unused": 0,
+          "existing": true,
+          "assumedMultiple": false
+        }
+      ],
+      "notes": [
+        "单次可用时长上限待确认",
+        "按次或按天核销待确认"
+      ],
+      "unused": 1,
+      "visitPlan": [
+        {
+          "index": 0,
+          "date": "2026-11-10",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 1,
+          "date": "2026-11-12",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "old",
+          "optionName": "已有3次权益"
+        },
+        {
+          "index": 2,
+          "date": "2026-11-14",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "old",
+          "optionName": "已有3次权益"
+        },
+        {
+          "index": 3,
+          "date": "2026-11-17",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 4,
+          "date": "2026-11-19",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 5,
+          "date": "2026-11-21",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 6,
+          "date": "2026-11-24",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 7,
+          "date": "2026-11-26",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 8,
+          "date": "2026-11-28",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 9,
+          "date": "2026-12-01",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 10,
+          "date": "2026-12-03",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "pack",
+          "optionName": "十次卡"
+        },
+        {
+          "index": 11,
+          "date": "2026-12-05",
+          "time": "19:00",
+          "minutes": 120,
+          "optionId": "old",
+          "optionName": "已有3次权益"
+        }
+      ]
+    },
+    "feasible": true,
+    "strategy": "单方案与已有权益匹配"
+  },
+  "reminder": {
+    "id": "test:2026-12-27",
+    "cardId": "test",
+    "name": "模拟十次卡",
+    "deadline": "2026-12-27",
+    "daysLeft": 8,
+    "remainingVisits": 6,
+    "remainingMinutes": null,
+    "remainingCents": null,
+    "planned": 2,
+    "unplanned": 4,
+    "method": "scheduled",
+    "estimatedCostCents": 9160,
+    "message": "按当前任务中已安排的到访，预计还有 4 次权益未安排。",
+    "actions": [
+      "安排到期前的可用日期",
+      "核实延期及预约条件",
+      "避免在权益未用完时重复购买"
+    ]
+  },
+  "decisionHistory": [
+    {
+      "at": "2026-11-10T00:00:00.000Z",
+      "reason": "用户补充：从2026-11-10开始，连续3周，每周二、四、六到访，每次停留2小时，晚上七点到。",
+      "previous": null,
+      "current": {
+        "cost": 22900,
+        "covered": 9,
+        "missing": 0,
+        "items": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "quantity": 1
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-11-10T00:00:00.000Z",
+      "reason": "用户补充：连续4周，每周二、四、六、日到访，十次卡可以买两张。",
+      "previous": {
+        "cost": 22900,
+        "covered": 9,
+        "missing": 0,
+        "items": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "quantity": 1
+          }
+        ]
+      },
+      "current": {
+        "cost": 35900,
+        "covered": 16,
+        "missing": 0,
+        "items": [
+          {
+            "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+            "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+            "quantity": 1
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-11-10T00:00:00.000Z",
+      "reason": "用户补充：工作日下午两点到，周末晚上七点到。",
+      "previous": {
+        "cost": 35900,
+        "covered": 16,
+        "missing": 0,
+        "items": [
+          {
+            "id": "group-d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+            "name": "晚自习月卡〖3.1米层高宽敞舒适〗",
+            "quantity": 1
+          }
+        ]
+      },
+      "current": {
+        "cost": 45800,
+        "covered": 16,
+        "missing": 0,
+        "items": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "quantity": 2
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-11-10T00:00:00.000Z",
+      "reason": "用户更新消费计划",
+      "previous": {
+        "cost": 45800,
+        "covered": 16,
+        "missing": 0,
+        "items": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "quantity": 2
+          }
+        ]
+      },
+      "current": {
+        "cost": 22900,
+        "covered": 10,
+        "missing": 6,
+        "items": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "quantity": 1
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-11-10T00:00:00.000Z",
+      "reason": "商家回复：10次卡〖20楼南向一线上塘河景〗 · 已按当前套餐的明确商家回复更新试算条件。",
+      "previous": {
+        "cost": 22900,
+        "covered": 10,
+        "missing": 6,
+        "items": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "quantity": 1
+          }
+        ]
+      },
+      "current": {
+        "cost": 22900,
+        "covered": 10,
+        "missing": 6,
+        "items": [
+          {
+            "id": "group-225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+            "name": "10次卡〖20楼南向一线上塘河景〗",
+            "quantity": 1
+          }
+        ]
+      }
+    }
+  ]
+}

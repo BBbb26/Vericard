@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="zh-CN" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="description" content="上传套餐截图，核对条款，按你的用法试算。">
+  <title>Vericard · 套餐分析</title>
+  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="agent.css">
+  <link rel="stylesheet" href="/assets/home-threads.css">
+</head>
+<body class="agent-page">
+<aside class="app-shell-sidebar" data-app-shell data-page="agent" aria-label="Vericard 导航"></aside>
+<div class="shell-content">
+  <div id="agentThreads" class="agent-threads" aria-hidden="true"></div>
+  <header class="shell-header">
+    <a class="agent-home-brand" href="/"><span data-icon="spark" aria-hidden="true"></span>Vericard</a>
+    <nav class="breadcrumb agent-chat-crumb" aria-label="页面位置"><span aria-current="page">AI 助手</span></nav>
+    <div class="shell-header-actions">
+      <span class="shell-local">本地服务</span>
+    </div>
+  </header>
+  <main id="agentMain" class="agent-main">
+    <header class="agent-intro" data-enter>
+      <h1 id="agentTitle"><span class="agent-home-title">这张卡，<strong>值得买吗？</strong></span><span class="agent-chat-title">套餐对话</span></h1>
+      <p class="agent-intro-copy">上传 1–8 张套餐截图，告诉我你打算怎么用，我来算哪种买法更省。</p>
+      <div id="agentBadges" class="agent-badges" aria-live="polite" hidden>
+        <span id="agentRecognized" class="agent-badge" data-icon="check" hidden><span></span></span>
+        <span id="agentPending" class="agent-badge agent-badge-pending" data-icon="message" hidden><span></span></span>
+      </div>
+    </header>
+
+    <div id="planBar" hidden>
+      <button id="planToggle" type="button" aria-expanded="false" aria-controls="planSheet">
+        <span class="plan-overview"><span class="plan-official-badge" title="这是当前生效的购买方案；对话中的试算预览不会改变它">正式方案</span><strong id="planName"></strong><span id="planMeta"></span></span>
+        <span class="plan-toggle-label" id="planToggleLabel">方案详情</span>
+      </button>
+    </div>
+    <section id="planSheet" hidden tabindex="-1" aria-label="方案详情"></section>
+    <form id="agentForm" class="agent-composer" data-enter novalidate aria-label="开始套餐分析">
+      <div id="agentComposer" class="agent-composer-box">
+        <label class="agent-visually-hidden" for="agentPrompt">问一个套餐问题</label>
+        <textarea id="agentPrompt" rows="2" maxlength="480" placeholder="比如，我这个月去 11 次，一般下午两点到，怎么买更省？" aria-describedby="agentHint"></textarea>
+        <ul id="agentAttachments" class="agent-attachments" aria-label="已选截图" hidden></ul>
+        <div class="agent-composer-actions">
+          <input class="agent-visually-hidden" id="agentFiles" type="file" accept="image/png,image/jpeg" multiple tabindex="-1" aria-label="选择套餐截图">
+          <div class="agent-compose-tools">
+            <button id="agentChoose" class="secondary agent-attach" type="button" data-icon="image"><span>选截图</span></button>
+          </div>
+          <button id="agentUpload" class="agent-submit" type="submit" data-icon="send"><span>比较套餐</span></button>
+        </div>
+      </div>
+      <p id="agentHint" class="agent-visually-hidden">支持 1–8 张 PNG 或 JPEG 截图，每张不超过 12 MB。</p>
+      <div class="agent-tools">
+        <details id="agentPlan" hidden>
+          <summary>填写使用计划<span class="agent-plan-optional">（可选）</span></summary>
+          <div class="agent-inputs">
+            <label>计划使用的项目<input id="agentService" maxlength="120" placeholder="例如：日间自习"></label>
+            <label>单次参考价（元）<input id="agentPrice" type="number" min="0" step=".01"></label>
+            <label>计划开始日<input id="agentStart" type="date" required></label>
+            <label>预计核销生效日<input id="agentActivation" type="date"></label>
+            <label>计划次数<input id="agentCount" type="number" min="0" max="52" value="6" required></label>
+            <label>每隔几天用一次<input id="agentGap" type="number" min="1" max="365" value="7" required></label>
+            <label>额外费用合计（元）<input id="agentFees" type="number" min="0" step=".01" placeholder="没有费用时填 0"></label>
+          </div>
+          <button id="agentRecalculate" type="button" class="secondary" hidden>更新使用计划</button>
+        </details>
+        <details id="agentPrivacy" title="分析方式与隐私设置">
+          <summary id="privacyState">正在检查对话服务</summary>
+        <label class="agent-model" id="agentModel">
+          <input id="agentDeepSeek" type="checkbox" disabled>
+          <span id="agentModelLabel">本地分析 · 云端辅助暂不可用</span>
+        </label>
+        <label class="agent-model">
+          <input id="agentOcrCloud" type="checkbox" disabled>
+          <span>允许 DeepSeek 分析截图中提取的脱敏文字</span>
+        </label>
+        <label class="agent-model" id="agentVisionLabel">
+          <input id="agentVision" type="checkbox" disabled>
+          <span>本次允许将截图发送给云端模型读取字段（视觉直读）并复核疑点</span>
+        </label>
+        </details>
+        <div class="agent-secondary">
+          <button id="agentDemo" type="button" class="ghost agent-example">无图体验<span data-icon="chevron" aria-hidden="true"></span></button>
+          <button id="agentRetry" type="button" class="secondary" hidden>重试识别</button>
+          <button id="agentReset" type="button" class="ghost" hidden>新分析</button>
+        </div>
+      </div>
+      <div class="agent-runline">
+        <p id="agentStatus" class="state-line" role="status" aria-live="polite"></p>
+        <button id="agentCancel" class="ghost" type="button" hidden>取消等待</button>
+      </div>
+    </form>
+
+    <div class="agent-home-features" data-enter aria-label="使用示例">
+      <span>填入示例</span>
+      <button type="button" data-example="我每周去自习室 3 次，连续 4 周，下午两点到。哪种卡更省？">自习室次卡</button>
+      <button type="button" data-example="我计划一个月总共 8 次，单次 18 元。买咖啡券划算吗？">咖啡券</button>
+      <button type="button" data-example="我每周去健身房 2 次，连续 4 周，预算 300 元。怎么买合适？">健身月卡</button>
+    </div>
+
+    <section id="walletRiskAlerts" class="agent-card" aria-live="polite" hidden></section>
+    <section id="conversation" class="agent-thread" aria-label="套餐对话" aria-live="polite" tabindex="0" hidden></section>
+
+  </main>
+</div>
+<dialog id="agentIssueDialog" class="shell-dialog" aria-labelledby="agentIssueDialogTitle">
+  <form id="agentIssueReply">
+    <h2 id="agentIssueDialogTitle">记录商家回复</h2>
+    <p id="agentIssueSubject" class="muted"></p>
+    <label for="agentIssueText">商家回复原文</label>
+    <textarea id="agentIssueText" rows="5" maxlength="1200" required></textarea>
+    <p class="muted">回复保存在本机，供你复核。试算条件可在比较区单独修改。</p>
+    <p id="agentIssueReplyStatus" class="state-line" role="status" hidden></p>
+    <div class="actions">
+      <button type="submit">保存回复</button>
+      <button type="button" class="secondary" id="agentIssueClose">关闭</button>
+    </div>
+  </form>
+</dialog>
+<!-- 脚本分组（defer 顺序即依赖顺序）：
+     1) 外壳：导航与卡包 API 客户端
+     2) 共享引擎：条款词汇 → 字段提取 → 套餐比较（KDZTerms → KDZExtract → KDZCompare）
+     3) 对话附属组件：疑点面板、卡包登记弹窗、风险提醒
+     4) 主逻辑：agent-ui.js（依赖以上全部，必须最后加载）
+     5) 首页视觉：Threads 背景（独立挂载，不参与业务逻辑） -->
+<script src="app-shell.js" defer></script>
+<script src="wallet-client.js" defer></script>
+<script src="risk-ui.js" defer></script>
+<script src="offer-terms.js" defer></script>
+<script src="extract.js" defer></script>
+<script src="comparison.js" defer></script>
+<script src="agent-issues.js" defer></script>
+<script src="agent-issue-ui.js" defer></script>
+<script src="wallet-enroll-ui.js" defer></script>
+<script src="agent-ui.js" defer></script>
+<script src="/assets/home-threads.js" defer></script>
+</body>
+</html>

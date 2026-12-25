@@ -1,0 +1,17 @@
+node_modules
+runtime-data
+data/images
+data/ocr
+data/model
+data/*.json
+data/ocr-models/*.gz
+data/wallet-proof
+evaluation/previews
+evaluation/work
+evaluation/ui-p2
+*.log
+.git
+.env
+.env.*
+*.key
+*.pem

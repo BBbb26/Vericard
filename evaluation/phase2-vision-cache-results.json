@@ -1,0 +1,360 @@
+{
+  "localRegions": 2,
+  "visualCalls": 2,
+  "groups": [
+    {
+      "id": "group-2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23",
+      "name": "〖限时福利〕星巴克经典咖啡星冰乐组合",
+      "imageIds": [
+        "2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23"
+      ],
+      "events": [
+        {
+          "field": "price",
+          "imageId": "2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23",
+          "lineId": 51,
+          "region": {
+            "left": 415,
+            "top": 1609,
+            "width": 142,
+            "height": 22
+          },
+          "original": "折 后 ¥ 229 ． 叨 0 次",
+          "reason": "报价区域存在不完整或损坏数字",
+          "attempts": [
+            {
+              "tool": "局部放大 OCR",
+              "attempt": 1,
+              "engine": "tesseract.js chi_sim+eng",
+              "values": [
+                "229.9"
+              ],
+              "outcome": "read"
+            },
+            {
+              "tool": "云端视觉复核",
+              "engine": "deepseek-flash",
+              "cacheHit": true,
+              "values": [
+                "229.9"
+              ],
+              "outcome": "read"
+            }
+          ],
+          "status": "corroborated"
+        }
+      ],
+      "blockedFields": [],
+      "refuted": [],
+      "replacements": [
+        {
+          "imageId": "2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23",
+          "lineId": 51,
+          "field": "price",
+          "text": "折 后 ¥229.9/100R",
+          "box": {
+            "x": 426,
+            "y": 1613,
+            "width": 122,
+            "height": 15
+          },
+          "corroborated": true,
+          "original": "折 后 ¥ 229 ． 叨 0 次",
+          "replace": false
+        }
+      ],
+      "issues": [
+        {
+          "kind": "missing",
+          "field": "expiryDays",
+          "status": "needs_review",
+          "message": "资料未提供明确有效期，请补充购买须知。",
+          "id": "group-2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23-issue-1"
+        }
+      ],
+      "facts": [
+        {
+          "field": "price",
+          "value": "229.9",
+          "imageId": "2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23",
+          "lineId": 18,
+          "quote": "¥ 229 · 9 / 共 10 次",
+          "box": {
+            "y": 687,
+            "width": 200,
+            "height": 34,
+            "x": 37
+          },
+          "status": "待核对",
+          "sourceType": "ocr",
+          "method": "本地OCR＋规则提取"
+        },
+        {
+          "field": "schedule",
+          "value": "退款金额将根据退款规则计算“周一至周日可用“07:00-22:00.随〉",
+          "imageId": "2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23",
+          "lineId": 26,
+          "quote": "退 款 金 额 将 根 据 退 款 规 则 计 算 “ 周 一 至 周 日 可 用 “ 07 ： 00 ． 22 ： 00 ． 随 〉",
+          "box": {
+            "y": 908,
+            "width": 559,
+            "height": 18,
+            "x": 65
+          },
+          "status": "待核对",
+          "sourceType": "ocr",
+          "method": "本地OCR＋规则提取"
+        },
+        {
+          "field": "price",
+          "value": "229.9",
+          "imageId": "2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23",
+          "lineId": 51,
+          "quote": "折 后 ¥229.9/100R",
+          "box": {
+            "x": 426,
+            "y": 1613,
+            "width": 122,
+            "height": 15
+          },
+          "status": "待核对",
+          "sourceLineId": 51,
+          "originalQuote": "折 后 ¥ 229 ． 叨 0 次",
+          "sourceType": "ocr-recheck",
+          "method": "tesseract.js chi_sim+eng",
+          "region": {
+            "left": 415,
+            "top": 1609,
+            "width": 142,
+            "height": 22
+          }
+        },
+        {
+          "field": "price",
+          "value": "229.9",
+          "imageId": "2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23",
+          "lineId": 51,
+          "quote": "折后 ¥229.9/10次",
+          "box": {
+            "x": 415,
+            "y": 1609,
+            "width": 142,
+            "height": 22
+          },
+          "status": "待核对",
+          "sourceType": "vision",
+          "method": "deepseek-flash",
+          "sourceLineId": 51,
+          "originalQuote": "折 后 ¥ 229 ． 叨 0 次",
+          "region": {
+            "left": 415,
+            "top": 1609,
+            "width": 142,
+            "height": 22
+          }
+        }
+      ]
+    },
+    {
+      "id": "group-34b8a49706a3c73a5925a83a0891a1fc0c18f8dd4ad6bd77755e4b38aa1b4631",
+      "name": "待核对套餐 2",
+      "imageIds": [
+        "34b8a49706a3c73a5925a83a0891a1fc0c18f8dd4ad6bd77755e4b38aa1b4631"
+      ],
+      "events": [
+        {
+          "field": "schedule",
+          "imageId": "34b8a49706a3c73a5925a83a0891a1fc0c18f8dd4ad6bd77755e4b38aa1b4631",
+          "lineId": 10,
+          "region": {
+            "left": 35,
+            "top": 884,
+            "width": 851,
+            "height": 55
+          },
+          "original": "。 周 一 至 周 五 18 点 · 24 占 周 六 周 日 全 天 可 用",
+          "reason": "开放时段可能存在误读",
+          "attempts": [
+            {
+              "tool": "局部放大 OCR",
+              "attempt": 1,
+              "engine": "tesseract.js chi_sim+eng",
+              "values": [
+                "“周一至周五18点-24点,周六周日全天可用"
+              ],
+              "outcome": "read"
+            },
+            {
+              "tool": "云端视觉复核",
+              "engine": "deepseek-flash",
+              "cacheHit": true,
+              "values": [
+                "周一至周五18点-24点,周六周日全天可用"
+              ],
+              "outcome": "read"
+            }
+          ],
+          "status": "corroborated"
+        }
+      ],
+      "blockedFields": [],
+      "refuted": [
+        {
+          "field": "schedule",
+          "value": "。周一至周五18点·24占周六周日全天可用",
+          "imageId": "34b8a49706a3c73a5925a83a0891a1fc0c18f8dd4ad6bd77755e4b38aa1b4631",
+          "lineId": 10,
+          "quote": "。 周 一 至 周 五 18 点 · 24 占 周 六 周 日 全 天 可 用",
+          "box": {
+            "y": 891,
+            "width": 801,
+            "height": 41,
+            "x": 60
+          },
+          "status": "待核对",
+          "sourceType": "ocr",
+          "method": "本地OCR＋规则提取",
+          "reason": "同一原图区域的第二 OCR 与视觉模型一致"
+        }
+      ],
+      "replacements": [
+        {
+          "imageId": "34b8a49706a3c73a5925a83a0891a1fc0c18f8dd4ad6bd77755e4b38aa1b4631",
+          "lineId": 10,
+          "field": "schedule",
+          "text": "“周一 至 周 五 18 点 -24 点 , 周 六 周 日 全 天 可 用",
+          "box": {
+            "x": 61,
+            "y": 891,
+            "width": 800,
+            "height": 43
+          },
+          "corroborated": true,
+          "original": "。 周 一 至 周 五 18 点 · 24 占 周 六 周 日 全 天 可 用",
+          "replace": true
+        }
+      ],
+      "issues": [
+        {
+          "kind": "meaning",
+          "field": "purchaseValidityDays",
+          "status": "needs_review",
+          "message": "购买后有效天数未说明首次核销或全部使用的截止含义，需核实。",
+          "id": "group-34b8a49706a3c73a5925a83a0891a1fc0c18f8dd4ad6bd77755e4b38aa1b4631-issue-1"
+        }
+      ],
+      "facts": [
+        {
+          "field": "price",
+          "value": "395",
+          "imageId": "34b8a49706a3c73a5925a83a0891a1fc0c18f8dd4ad6bd77755e4b38aa1b4631",
+          "lineId": 30,
+          "quote": "折 后 ¥ 395",
+          "box": {
+            "y": 2368,
+            "width": 167,
+            "height": 35,
+            "x": 684
+          },
+          "status": "待核对",
+          "sourceType": "ocr",
+          "method": "本地OCR＋规则提取"
+        },
+        {
+          "field": "schedule",
+          "value": "“周一至周五18点-24点,周六周日全天可用",
+          "imageId": "34b8a49706a3c73a5925a83a0891a1fc0c18f8dd4ad6bd77755e4b38aa1b4631",
+          "lineId": 10,
+          "quote": "“周一 至 周 五 18 点 -24 点 , 周 六 周 日 全 天 可 用",
+          "box": {
+            "x": 61,
+            "y": 891,
+            "width": 800,
+            "height": 43
+          },
+          "status": "待核对",
+          "sourceType": "ocr-recheck",
+          "method": "tesseract.js chi_sim+eng",
+          "sourceLineId": 10,
+          "originalQuote": "。 周 一 至 周 五 18 点 · 24 占 周 六 周 日 全 天 可 用",
+          "region": {
+            "left": 35,
+            "top": 884,
+            "width": 851,
+            "height": 55
+          }
+        },
+        {
+          "field": "schedule",
+          "value": "周一至周五18点-24点,周六周日全天可用",
+          "imageId": "34b8a49706a3c73a5925a83a0891a1fc0c18f8dd4ad6bd77755e4b38aa1b4631",
+          "lineId": 10,
+          "quote": "周一至周五18点-24点,周六周日全天可用",
+          "box": {
+            "x": 35,
+            "y": 884,
+            "width": 851,
+            "height": 55
+          },
+          "status": "待核对",
+          "sourceType": "vision",
+          "method": "deepseek-flash",
+          "sourceLineId": 10,
+          "originalQuote": "。 周 一 至 周 五 18 点 · 24 占 周 六 周 日 全 天 可 用",
+          "region": {
+            "left": 35,
+            "top": 884,
+            "width": 851,
+            "height": 55
+          }
+        }
+      ]
+    }
+  ],
+  "usage": [
+    {
+      "time": "2026-12-18T17:27:34.087Z",
+      "actor": "b2b5c6933ff3bb7ef08433ed4063734667e280457d4a4ffe55cc27c20ed0340c",
+      "task": "538fa667ef5310964debc519a0673fe79a274d4242a120ccb060bb8b4da9ca91",
+      "model": "deepseek-flash",
+      "outcome": "success",
+      "elapsedMs": 506,
+      "inputTokens": 308,
+      "outputTokens": 16,
+      "estimatedYuan": null,
+      "reservedYuan": null
+    },
+    {
+      "time": "2026-12-18T17:27:35.090Z",
+      "actor": "b2b5c6933ff3bb7ef08433ed4063734667e280457d4a4ffe55cc27c20ed0340c",
+      "task": "538fa667ef5310964debc519a0673fe79a274d4242a120ccb060bb8b4da9ca91",
+      "model": "deepseek-flash",
+      "outcome": "success",
+      "elapsedMs": 433,
+      "inputTokens": 310,
+      "outputTokens": 20,
+      "estimatedYuan": null,
+      "reservedYuan": null
+    },
+    {
+      "time": "2026-12-18T17:44:43.889Z",
+      "actor": "b2b5c6933ff3bb7ef08433ed4063734667e280457d4a4ffe55cc27c20ed0340c",
+      "task": "538fa667ef5310964debc519a0673fe79a274d4242a120ccb060bb8b4da9ca91",
+      "model": "deepseek-flash",
+      "outcome": "cache_hit",
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "estimatedYuan": 0
+    },
+    {
+      "time": "2026-12-18T17:44:44.473Z",
+      "actor": "b2b5c6933ff3bb7ef08433ed4063734667e280457d4a4ffe55cc27c20ed0340c",
+      "task": "538fa667ef5310964debc519a0673fe79a274d4242a120ccb060bb8b4da9ca91",
+      "model": "deepseek-flash",
+      "outcome": "cache_hit",
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "estimatedYuan": 0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "turns": [
+    {
+      "q": "我准备去十三次，晚上七点，预算四百五十元",
+      "ms": 1099,
+      "provider": "deepseek",
+      "composed": true,
+      "visits": 13
+    },
+    {
+      "q": "我如果去十六次呢",
+      "ms": 1004,
+      "provider": "deepseek",
+      "composed": true,
+      "visits": 16
+    }
+  ],
+  "calls": 4,
+  "input": 906,
+  "output": 120,
+  "peakNoCacheYuan": 0.002772,
+  "cacheHits": 0
+}

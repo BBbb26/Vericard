@@ -1,0 +1,394 @@
+{
+  "summary": {
+    "model": "deepseek-flash",
+    "selected": 8,
+    "successful": 8,
+    "cacheHits": 8,
+    "labelCount": 22,
+    "correct": 22,
+    "missing": 0,
+    "wrong": 0,
+    "inputTokens": 0,
+    "outputTokens": 0
+  },
+  "results": [
+    {
+      "imageId": "225862f8440035f5f64d36c2763876eb0427fbbe45c326861a8169c4980ba2b4",
+      "status": "success",
+      "elapsedMs": 8,
+      "usage": null,
+      "cacheHit": true,
+      "candidates": [
+        {
+          "field": "price",
+          "value": "229",
+          "quote": "¥229"
+        },
+        {
+          "field": "listPrice",
+          "value": "300",
+          "quote": "¥300"
+        },
+        {
+          "field": "visitCount",
+          "value": "10",
+          "quote": "10次卡"
+        },
+        {
+          "field": "purchaseValidityDays",
+          "value": "90",
+          "quote": "购买后90天..."
+        },
+        {
+          "field": "schedule",
+          "value": "周一至周日06:00-23:59可用",
+          "quote": "周一至周日06:00-23:59可用"
+        },
+        {
+          "field": "reservation",
+          "value": "免预约",
+          "quote": "免预约"
+        }
+      ],
+      "labels": [
+        {
+          "field": "price",
+          "value": "229",
+          "result": "correct"
+        },
+        {
+          "field": "listPrice",
+          "value": "300",
+          "result": "correct"
+        },
+        {
+          "field": "visitCount",
+          "value": "10",
+          "result": "correct"
+        }
+      ]
+    },
+    {
+      "imageId": "750867263d51250d24726bbb0e21b31567601048ab3ed2b7418841aec6e10c36",
+      "status": "success",
+      "elapsedMs": 5,
+      "usage": null,
+      "cacheHit": true,
+      "candidates": [
+        {
+          "field": "price",
+          "value": "229",
+          "quote": "折后 ¥229"
+        },
+        {
+          "field": "purchaseValidityDays",
+          "value": "90",
+          "quote": "购买后90天内有效"
+        },
+        {
+          "field": "schedule",
+          "value": "06:00-23:59",
+          "quote": "06:00-23:59"
+        },
+        {
+          "field": "reservation",
+          "value": "无需预约，如遇消费高峰时段您可能需要排队",
+          "quote": "无需预约，如遇消费高峰时段您可能需要排队"
+        }
+      ],
+      "labels": [
+        {
+          "field": "purchaseValidityDays",
+          "value": "90",
+          "result": "correct"
+        },
+        {
+          "field": "schedule",
+          "value": "06:00-23:59",
+          "result": "correct"
+        }
+      ]
+    },
+    {
+      "imageId": "6db2ead20a17de8e4ee5106cc00019912625a49ad5fbcfabeab7333f9728ecc4",
+      "status": "success",
+      "elapsedMs": 5,
+      "usage": null,
+      "cacheHit": true,
+      "candidates": [
+        {
+          "field": "price",
+          "value": "229",
+          "quote": "折后 ¥229"
+        },
+        {
+          "field": "purchaseValidityDays",
+          "value": "90",
+          "quote": "购买后90天内有效"
+        },
+        {
+          "field": "schedule",
+          "value": "06:00-23:59",
+          "quote": "06:00-23:59"
+        },
+        {
+          "field": "reservation",
+          "value": "无需预约，如遇消费高峰时段您可能需要排队",
+          "quote": "无需预约，如遇消费高峰时段您可能需要排队"
+        }
+      ],
+      "labels": [
+        {
+          "field": "purchaseValidityDays",
+          "value": "90",
+          "result": "correct"
+        },
+        {
+          "field": "schedule",
+          "value": "06:00-23:59",
+          "result": "correct"
+        }
+      ]
+    },
+    {
+      "imageId": "d183c3e24974ec7df6c02b85a51cbcf59aa8740c3f6c2fb6313040195de47c70",
+      "status": "success",
+      "elapsedMs": 4,
+      "usage": null,
+      "cacheHit": true,
+      "candidates": [
+        {
+          "field": "price",
+          "value": "359",
+          "quote": "¥359"
+        },
+        {
+          "field": "listPrice",
+          "value": "459",
+          "quote": "¥459"
+        },
+        {
+          "field": "activationDeadlineDays",
+          "value": "90",
+          "quote": "购买后90天内..."
+        },
+        {
+          "field": "continuousDays",
+          "value": "30",
+          "quote": "连续30天使用"
+        }
+      ],
+      "labels": [
+        {
+          "field": "price",
+          "value": "359",
+          "result": "correct"
+        },
+        {
+          "field": "listPrice",
+          "value": "459",
+          "result": "correct"
+        }
+      ]
+    },
+    {
+      "imageId": "c255f6e74398f8b745af88030179b1f1cebd97b004677ad3f5b81c528bd89c42",
+      "status": "success",
+      "elapsedMs": 4,
+      "usage": null,
+      "cacheHit": true,
+      "candidates": [
+        {
+          "field": "price",
+          "value": "359",
+          "quote": "折后 ¥359"
+        },
+        {
+          "field": "continuousDays",
+          "value": "30",
+          "quote": "连续30天使用"
+        },
+        {
+          "field": "reservation",
+          "value": "需至少提前2小时联系管家预约！",
+          "quote": "需至少提前2小时联系管家预约！"
+        },
+        {
+          "field": "purchaseValidityDays",
+          "value": "15",
+          "quote": "购买后15天内有效。"
+        },
+        {
+          "field": "purchaseValidityDays",
+          "value": "90",
+          "quote": "购买后90天内有效"
+        }
+      ],
+      "labels": [
+        {
+          "field": "continuousDays",
+          "value": "30",
+          "result": "correct"
+        },
+        {
+          "field": "purchaseValidityDays",
+          "value": "15",
+          "result": "correct"
+        },
+        {
+          "field": "purchaseValidityDays",
+          "value": "90",
+          "result": "correct"
+        },
+        {
+          "field": "reservation",
+          "value": "提前2小时预约",
+          "result": "correct"
+        }
+      ]
+    },
+    {
+      "imageId": "d671127f9e2542fe53bb7889270cf0444454073dff139538bff75a973667f2bd",
+      "status": "success",
+      "elapsedMs": 4,
+      "usage": null,
+      "cacheHit": true,
+      "candidates": [
+        {
+          "field": "price",
+          "value": "359",
+          "quote": "折后 ¥359"
+        },
+        {
+          "field": "purchaseValidityDays",
+          "value": "90",
+          "quote": "购买后90天内有效"
+        },
+        {
+          "field": "schedule",
+          "value": "周一至周五18:00-23:59，周六周日06:00-23:59",
+          "quote": "周一至周五18:00-23:59，周六周日06:00-23:59"
+        },
+        {
+          "field": "reservation",
+          "value": "无需预约，如遇消费高峰时段您可能需要排队",
+          "quote": "无需预约，如遇消费高峰时段您可能需要排队"
+        },
+        {
+          "field": "perUseVoucherLimit",
+          "value": "1",
+          "quote": "每次消费限用1张"
+        }
+      ],
+      "labels": [
+        {
+          "field": "purchaseValidityDays",
+          "value": "90",
+          "result": "correct"
+        },
+        {
+          "field": "schedule",
+          "value": "周一至周五18:00-23:59,周六周日06:00-23:59",
+          "result": "correct"
+        },
+        {
+          "field": "perUseVoucherLimit",
+          "value": "1",
+          "result": "correct"
+        },
+        {
+          "field": "reservation",
+          "value": "无需预约",
+          "result": "correct"
+        }
+      ]
+    },
+    {
+      "imageId": "2e9d7f0b8be9f013da51628cdc53f660836d4b9201c68aef9857df82dcc52a23",
+      "status": "success",
+      "elapsedMs": 5,
+      "usage": null,
+      "cacheHit": true,
+      "candidates": [
+        {
+          "field": "price",
+          "value": "229.9",
+          "quote": "¥229.9/共10次"
+        },
+        {
+          "field": "listPrice",
+          "value": "400",
+          "quote": "零售价 ¥400"
+        },
+        {
+          "field": "visitCount",
+          "value": "10",
+          "quote": "共10次"
+        },
+        {
+          "field": "schedule",
+          "value": "周一至周日可用 · 07:00-22:00",
+          "quote": "周一至周日可用 · 07:00-22:00"
+        }
+      ],
+      "labels": [
+        {
+          "field": "price",
+          "value": "229.9",
+          "result": "correct"
+        },
+        {
+          "field": "listPrice",
+          "value": "400",
+          "result": "correct"
+        },
+        {
+          "field": "visitCount",
+          "value": "10",
+          "result": "correct"
+        }
+      ]
+    },
+    {
+      "imageId": "5852c2a153b7dc6b2893ae7907d618cf0fa987e4f7049454c010e4607e903ce9",
+      "status": "success",
+      "elapsedMs": 3,
+      "usage": null,
+      "cacheHit": true,
+      "candidates": [
+        {
+          "field": "purchaseValidityDays",
+          "value": "60",
+          "quote": "购买之后60天有效"
+        },
+        {
+          "field": "schedule",
+          "value": "07:00-22:00",
+          "quote": "07:00-22:00"
+        },
+        {
+          "field": "dailyPurchaseLimit",
+          "value": "3",
+          "quote": "每人每天最多购买3张美团券"
+        },
+        {
+          "field": "reservation",
+          "value": "无需预约，消费高峰期可能需要等位",
+          "quote": "无需预约，消费高峰期可能需要等位"
+        }
+      ],
+      "labels": [
+        {
+          "field": "schedule",
+          "value": "07:00-22:00",
+          "result": "correct"
+        },
+        {
+          "field": "dailyPurchaseLimit",
+          "value": "3",
+          "result": "correct"
+        }
+      ]
+    }
+  ]
+}

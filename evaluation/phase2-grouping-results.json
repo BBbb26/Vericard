@@ -1,0 +1,128 @@
+{
+  "images": 115,
+  "referenceGroups": 33,
+  "old": {
+    "groups": 18,
+    "covered": 85,
+    "unmatched": 30,
+    "suggestedPairs": 334,
+    "correctPairs": 109,
+    "wrongPairs": 225,
+    "truePairs": 162,
+    "precision": 0.3263473053892216,
+    "recall": 0.6728395061728395
+  },
+  "revised": {
+    "groups": 34,
+    "covered": 90,
+    "unmatched": 25,
+    "suggestedPairs": 97,
+    "correctPairs": 97,
+    "wrongPairs": 0,
+    "truePairs": 162,
+    "precision": 1,
+    "recall": 0.5987654320987654
+  },
+  "unmatched": [
+    {
+      "imageId": "3d2c98672b26beaa2b183b89678f3b21f5a1d86651ed5655697765b2c7b2bfcb",
+      "reason": "多个套餐报价吻合，无法确定归属"
+    },
+    {
+      "imageId": "14304dd59a57b6f4b2e143d4d4e28c327312bcf7fcf96c1441005a79eac4d611",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "482ef03804799697b26d5dbf72d98ae0eb3db2fb74df0b2b70262bbcf927d3b1",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "4bcbd6729fe216c23fde009b35c76f1c9e6e7f61a19d717c0fce4054673d13b3",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "f1dcc0f1fd22afa11cb8b9052c5384628e179ea90e8bbd6564c14c39e9560f89",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "077819187e312e4218d8807ef4223645edefb74c22ec33de259713a922de39a9",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "e4194a627e5f58c118808f21be3d91f584ed18edadcd15972b6f0ebfe859de3a",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "7e7818af452c3a2ff4a3b26c03ceda92ca9acce2defa3c227ab9ccf2d8e5bbba",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "f4a9fcc7b2b656971f39d9ca5005a364739ff32950c40b51d4c2c643c12e9b11",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "8c3b88c8342f18aeefe09cee2ac9b05ecefc82ecb8ec02434209e8381f5e5f7e",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "e813b78f2340216428fdfce051f59aa0e560517040e1c1e6954d6403b1ec6700",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "60a24af0a8d98ed52a0f7ba76bc0216daf1e5b7f641f928487a3e86961f7a944",
+      "reason": "多个套餐报价吻合，无法确定归属"
+    },
+    {
+      "imageId": "9070c22e34ea89710735e4aca4acb12df3e263e7e78ab6e70d9b985b41815b15",
+      "reason": "多个套餐报价吻合，无法确定归属"
+    },
+    {
+      "imageId": "8b299c882856bdb2caa0af1924f1f16e9c216226ee096e13a019d3171e949b47",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "2dd7c1fa51ea4f7d1eefb6d2ca3415cd746fa7ae6d61cfd4442d082992d084d2",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "5852c2a153b7dc6b2893ae7907d618cf0fa987e4f7049454c010e4607e903ce9",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "12573e845fc6273d90b0091fef20b88fc2a717d6bf9ab17ad9ec73fadd12a897",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "aa7e98b8728d8fde002d95ca2ebccbec1b795e6311ab50c96d7da761b78bef7f",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "7c46fe236a9e220893e4da5d2cb40bc4803c7222de54c7b044277fd6e15610c1",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "0d577698134f18f2eea15a57c910c3ae4f3c17b01c11704a646aab2f4ff21439",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "b3dfbb06b9a220e3df9874263ae7cac45b5be0c1cb452b5bc84150194a0aee36",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "b918cabd2be864f860de2ae9ec82aa6ab894489de23c5389cc531ab6c1734786",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "d8d6de304a1791cd7f7437cd486373325a7b506da35ca30b77385a79f82cf391",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "0d34c26fd5660649f1fecc04fde4bc8b2681bf68cf0e795e4a880039ac55320e",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    },
+    {
+      "imageId": "b1cf4bdc71532e1d776e2fdc52108e6057e1f0f65fdd2743c53aff6428c41446",
+      "reason": "缺少可区分的商品身份或连续页面证据"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: vericard
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: DEEPSEEK_API_KEY
+        sync: false

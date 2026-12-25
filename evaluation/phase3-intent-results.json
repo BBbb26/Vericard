@@ -1,0 +1,47 @@
+{
+  "goal": {
+    "budgetCents": 40000,
+    "visits": 12
+  },
+  "steps": [
+    {
+      "tool": "interpret_goal",
+      "detail": "云端模型协助理解非标准表达，经原文校验采用 2 个补充字段。"
+    },
+    {
+      "tool": "read_packages",
+      "detail": "读取 2 个有明确报价与类型的购买选项；0 个暂未进入计算。"
+    },
+    {
+      "tool": "optimize",
+      "detail": "对 12 次到访搜索了 3 个购买组合，并为每次到访匹配可用权益。"
+    },
+    {
+      "tool": "simulate",
+      "detail": "额外试算 1 种条件，选择可能改变当前购买方案的疑点。"
+    },
+    {
+      "tool": "verify",
+      "detail": "已核对匹配去重、使用日期时段、数量限制、预算及总支出。"
+    },
+    {
+      "tool": "ask_user",
+      "detail": "你通常几点到店？下午与晚间到访会改变套餐的覆盖情况。"
+    }
+  ],
+  "status": "awaiting_information",
+  "events": [
+    {
+      "time": "2026-12-18T18:17:39.107Z",
+      "actor": "afff809cab9347db4815d6e6d3d761a9a2b0d69d61d4686ee6d5c0ddf128db5d",
+      "task": "4f2ec4597b5a7b7c107cbe435055c3645cdc33c77da088ab4e383f739e926de5",
+      "model": "deepseek-flash",
+      "outcome": "success",
+      "elapsedMs": 603,
+      "inputTokens": 150,
+      "outputTokens": 49,
+      "estimatedYuan": null,
+      "reservedYuan": null
+    }
+  ]
+}
