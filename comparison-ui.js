@@ -1,6 +1,8 @@
 // 职责：多套餐比较页（comparison.html）UI——上传归组、结果区渲染、即时试算滑块与卡包登记入口。
 // 计算逻辑共享 window.KDZCompare（comparison.js），不在此文件重复实现；
 // 与对话页 agent-ui.js 的界面层各管一页，收敛计划见优化实施方案第四步。
+// 兼容 HTTP 环境（非安全上下文）没有 crypto.randomUUID 的浏览器（同步自远程 3dfb4b9）
+if (typeof crypto !== 'undefined' && !crypto.randomUUID) { crypto.randomUUID = function(){return 'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,function(c){var r=Math.random()*16|0,v=c==='x'?r:(r&3|8);return v.toString(16)})}; }
 'use strict';
 
 (() => {
