@@ -6,6 +6,11 @@
 > 为什么不能静态托管：本应用是 Node 常驻服务（`server.js`）+ 服务端模型密钥 +
 > 本地文件持久化，纯静态站点跑不了（详见《Vericard-2.0现状分析报告》）。
 
+> ⚠️ 容器/ Linux 镜像必须用 **Node 24**（Dockerfile 已是 `node:24-slim`）：tesseract.js 6 的
+> 依赖 wasm-feature-detect@1.10 含 `import.source` 语法，Node 22 解析不了会在 OCR 工作线程里
+> 抛未捕获异常，导致整个进程退出（Render 返回 502 空响应，前端表现为 `Unexpected end of JSON input`）。
+> 本机 Windows 开发走 Windows OCR 不走 tesseract.js，所以这个问题只在 Linux 部署时暴露。
+
 ## 方式一：Render（免费，最省事，推荐）
 
 ### 1) 本机初始化 Git 并推到 GitHub（GitHub 打不开时先配代理）
